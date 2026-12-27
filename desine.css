@@ -35,3 +35,62 @@ h1,h2{
     font-family: "Titan One", sans-serif;
     font-weight: 400;
 }
+header{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: black;
+}
+header div{
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 15px 8%;
+}
+.logo{
+    color: var(--orange);
+    font-size: 36px;
+}
+header ul{
+    display: flex;
+    gap: 30px;
+    color: snow;
+    font-size: 20px;
+}
+header a:hover{
+    color: var(--orange);
+}
+#home{
+    min-height: 84vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 80px 8%;
+    color: snow;
+    background-image: 
+    linear-gradient(rgba(0,0,0,0.9),rgba(0,0,0,0.3)),url(images/coffee-cup-table-defocused-cafeteria-background_1257223-93958.avif);
+    background-size: cover;
+    background-position: center;
+}
+#home h2{
+    font-size: clamp(40px,7vw,90px);
+    line-height: 1.1;
+    max-width: 800px;
+}
+#home p{
+    font-size: 24px;
+}
+#home a{
+    background-color: var(--orange);
+    padding: 12px 40px;
+    font-size: 20px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+#home a:hover{
+    color: var(--broune);
+    background-color: snow;
+}
