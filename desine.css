@@ -124,3 +124,35 @@ header a:hover{
 .about-text{
     font-size: 25px;
 }
+#menu{
+    background-color: var(--bege);
+    text-align: center;
+}
+#menu div {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 30px;
+}
+.cofes{
+    background-color: var(--white);
+    border-radius: 20px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    transition: transform 0.3s;
+}
+.cofes:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.cofes img{
+    width: 100%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+.cofes h3{
+    font-size: 26px;
+}
+.cofes p:last-child{
+    font-size: 24px;
+    color: rgb(0, 98, 0);
+}
