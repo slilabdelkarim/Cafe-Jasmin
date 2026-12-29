@@ -156,3 +156,22 @@ header a:hover{
     font-size: 24px;
     color: rgb(0, 98, 0);
 }
+#galery{
+    text-align: center;
+    padding: 80px 8%;
+    
+}
+#galery h2{
+    font-size: 42px;
+}
+#galery article{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+}
+.photos{
+    border-radius: 20px;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
